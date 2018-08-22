@@ -7,4 +7,5 @@
 | [/bus/B2406/path](https://bus.kakao.com/bus/B2406/path) | 버스 노선 |
 | [/bus/B2406/locations](https://bus.kakao.com/bus/B2406/locations) | 버스 현재 위치 |
 | [/busstop/BS69978/summary](https://bus.kakao.com/busstop/BS69978/summary) | 정류장 요약 |
-| [/busstop/BS69978/arrivals](https://bus.kakao.com/busstop/BS69978/arrivals) | 정류장 버스 목록 및 도착 현황 |
+| [/busstop/BS69978/arrivals](https://bus.kakao.com/busstop/BS69978/arrivals) | 정류장 버스 목록 |
+| [/busstop/BS69978/arrivals](https://bus.kakao.com/busstop/BS69978/arrivals) | 정류장 버스 도착 현황 |
